@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>Abhishek Tiwari | Profile</title>
+<style>
+:root{--red:#ff1838;--bg:#070709;--panel:#111116;--muted:#b8b8c2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 80% 5%,#351018 0,transparent 28%),var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1000px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#08080bee;backdrop-filter:blur(12px);border-bottom:1px solid #8f1027}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 0}
+.brand{font-weight:900;font-size:20px;letter-spacing:.4px}.brand span{color:var(--red)}
+nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:#ddd}
+nav a:hover,.social:hover{color:#fff;border-color:var(--red)}
+.hero{margin:28px auto 18px;padding:34px 24px;text-align:center;border:1px solid #641326;border-radius:22px;background:linear-gradient(135deg,#171116,#08080b 60%,#260b13);box-shadow:0 0 28px #ff183822}
+.avatar{width:116px;height:116px;margin:auto auto 15px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#ff304b,#520b1b);border:4px solid #fff;box-shadow:0 0 24px #ff1838aa;font-size:42px;font-weight:900}
+h1{font-size:clamp(32px,7vw,54px);margin:8px 0}h1 span{color:var(--red)}
+.tag{color:#ddd;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+.motto{margin:18px 0 0;color:#ff7185;font-weight:bold}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px auto}
+.card{padding:22px;border:1px solid #4a1a27;border-radius:17px;background:linear-gradient(145deg,#15151b,#0b0b0e);box-shadow:0 8px 24px #0008}
+h2{font-size:19px;margin:0 0 14px;color:#fff}h2:before{content:"";display:inline-block;width:5px;height:18px;background:var(--red);margin-right:10px;vertical-align:-3px;border-radius:4px}
+p{line-height:1.65;color:#ddd;margin:8px 0}
+.pills{display:flex;flex-wrap:wrap;gap:9px}.pill{padding:9px 13px;border:1px solid #743044;border-radius:30px;color:#eee;font-size:13px;background:#1b1015}
+.socials{display:grid;gap:10px}
+.social{display:flex;justify-content:space-between;align-items:center;padding:14px 15px;border:1px solid #4b2430;border-radius:12px;background:#171116;transition:.2s}
+.social b{font-size:14px}.social small{display:block;color:var(--muted);margin-top:4px}
+.social .arrow{color:var(--red);font-size:20px}
+.note{font-size:12px;color:#aaa}
+footer{text-align:center;padding:25px 10px 35px;color:#aaa;border-top:1px solid #35101a;margin-top:25px}
+footer strong{color:var(--red)}
+@media(max-width:650px){nav{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.hero{padding:28px 15px}.wrap{width:94%}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <div class="brand">亗 <span>ABHISHEK</span> TIWARI</div>
+  <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#gaming">Gaming</a><a href="#social">Links</a></div>
+</nav></div></header>
+
+<main class="wrap">
+<section class="hero">
+  <div class="avatar" aria-label="Initials AT">AT</div>
+  <div class="tag">Welcome to my profile</div>
+  <h1>Abhishek <span>Tiwari</span></h1>
+  <p>Gamer • Tech Lover • Creator</p>
+  <div class="motto">DREAM BIG ✦ STAY STRONG</div>
+</section>
+
+<div class="grid">
+  <section class="card" id="about">
+    <h2>About Me</h2>
+    <p>Hi, I'm <strong>Abhishek Tiwari</strong> 👑</p>
+    <p>Welcome to my personal profile. I enjoy gaming, technology, creativity and learning new things.</p>
+    <p class="note">This page only shows the details I choose to share publicly.</p>
+  </section>
+  <section class="card" id="skills">
+    <h2>My Interests</h2>
+    <div class="pills">
+      <span class="pill">🎮 Gaming</span><span class="pill">💻 Technology</span>
+      <span class="pill">🎨 Designing</span><span class="pill">🎬 Editing</span>
+      <span class="pill">🚀 Learning</span>
+    </div>
+  </section>
+  <section class="card" id="gaming">
+    <h2>Gaming Profile</h2>
+    <p><strong>Game:</strong> Free Fire</p>
+    <p><strong>In-game name:</strong> Add your IGN here</p>
+    <p><strong>Guild:</strong> Add your guild name here</p>
+    <p class="note">Edit these sample fields before sharing your page.</p>
+  </section>
+  <section class="card" id="social">
+    <h2>My Social Links</h2>
+    <div class="socials">
+      <a class="social" href="#" onclick="return missingLink(event,'Telegram')"><span><b>✈️ Telegram</b><small>Add your Telegram profile/channel URL</small></span><span class="arrow">›</span></a>
+      <a class="social" href="#" onclick="return missingLink(event,'Instagram')"><span><b>📸 Instagram</b><small>Add your Instagram profile URL</small></span><span class="arrow">›</span></a>
+      <a class="social" href="#" onclick="return missingLink(event,'YouTube')"><span><b>▶️ YouTube</b><small>Add your YouTube channel URL</small></span><span class="arrow">›</span></a>
+      <a class="social" href="#" onclick="return missingLink(event,'WhatsApp')"><span><b>💬 WhatsApp</b><small>Add a contact link only if you want it public</small></span><span class="arrow">›</span></a>
+    </div>
+  </section>
+</div>
+</main>
+<footer>Made with <strong>♥</strong> by Abhishek Tiwari<br><span class="note">Keep Supporting • Keep Loving</span></footer>
+<script>
+function missingLink(e, service){
+  e.preventDefault();
+  alert("Add your own " + service + " URL in this HTML file before sharing your profile.");
+  return false;
+}
+</script>
+</body>
+</html>
